@@ -1,23 +1,23 @@
-HTML Slides licence (freeware)
+Hyperstage licence (freeware)
 
 Copyright (c) 2026 napejoon. All rights reserved.
 
-1. Use. You may install and use HTML Slides (the command-line program, the Launcher window and the installers) on
+1. Use. You may install and use Hyperstage (the command-line program, the Launcher window and the installers) on
    any number of computers, free of charge, for any purpose, commercial use included.
 
-2. Your decks. Decks, exports (HTML, PDF, MP4, images) and other files you make with HTML Slides belong to you.
+2. Your decks. Decks, exports (HTML, PDF, MP4, images) and other files you make with Hyperstage belong to you.
    The animation engine and theme embedded in every deck's HTML file are licensed under the MIT licence below, so a
    deck can be shared, modified and opened anywhere without asking.
 
 3. Redistribution. You may share the unmodified installers as published at
-   https://github.com/napejoon/html-slides-releases. You may not distribute modified installers or modified copies
+   https://github.com/napejoon/hyperstage-releases. You may not distribute modified installers or modified copies
    of the program, and you may not sell the program.
 
-4. Third-party components. HTML Slides includes or fetches third-party software, listed in
+4. Third-party components. Hyperstage includes or fetches third-party software, listed in
    THIRD-PARTY-NOTICES.txt, each under its own licence. Nothing in this licence limits your rights under those
    licences. FFmpeg, fetched by Setup on Windows, is a separate program under the GNU General Public License.
 
-5. No warranty. HTML Slides is provided "as is", without warranty of any kind, express or implied. In no event
+5. No warranty. Hyperstage is provided "as is", without warranty of any kind, express or implied. In no event
    shall the author be liable for any claim, damages or other liability arising from the use of the program.
 
 -----------------------------------------------------------------------------------------------------------------

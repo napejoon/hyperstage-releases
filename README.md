@@ -1,10 +1,12 @@
-# HTML Slides
+# Hyperstage
 
 [English](README.en.md)
 
-HTML Slides สร้างสไลด์นำเสนอที่ **อธิบายด้วยแอนิเมชัน** จากไฟล์ข้อความ (Markdown) ออกมาเป็น **ไฟล์ HTML ไฟล์เดียว** ที่เปิดได้ในเบราว์เซอร์ทุกตัวแบบออฟไลน์ ส่งออกเป็น **MP4** และ **PDF** ได้ และตรวจคุณภาพอัตโนมัติได้ ผลลัพธ์ออกมาเหมือนกันทุกพิกเซลทั้งบน Windows 11 และ Ubuntu 24.04
+ก่อนเวอร์ชัน 0.4.0 โปรแกรมนี้ชื่อ HTML Slides ตัวที่ติดตั้งไว้แล้วกดอัปเดตได้ตามปกติ
 
-![หน้าต่าง HTML Slides](images/ui-deck.png)
+Hyperstage สร้างสไลด์นำเสนอที่ **อธิบายด้วยแอนิเมชัน** จากไฟล์ข้อความ (Markdown) ออกมาเป็น **ไฟล์ HTML ไฟล์เดียว** ที่เปิดได้ในเบราว์เซอร์ทุกตัวแบบออฟไลน์ ส่งออกเป็น **MP4** และ **PDF** ได้ และตรวจคุณภาพอัตโนมัติได้ ผลลัพธ์ออกมาเหมือนกันทุกพิกเซลทั้งบน Windows 11 และ Ubuntu 24.04
+
+![หน้าต่าง Hyperstage](images/ui-deck.png)
 
 - **เขียนเป็นข้อความ แสดงเป็นแอนิเมชัน**: เนื้อหาเขียนเป็นสถานะสุดท้ายของสไลด์ แล้วบอกลำดับการเผยทีละขั้นในบล็อก `steps` เช่น `build #rule` หรือ `count-up #q from=0`
 - **ท่าอธิบาย 18 แบบ (Moves)**: เผยทีละความคิด, หรี่ส่วนอื่นให้เห็นจุดสำคัญ, ลากเส้นตามเส้นทาง, ซูมเข้าไปดูรายละเอียด, นับตัวเลขขึ้น ฯลฯ
@@ -36,16 +38,16 @@ HTML Slides สร้างสไลด์นำเสนอที่ **อธ�
 
 ต้องใช้ Windows 10 (1809 ขึ้นไป) หรือ Windows 11 แบบ 64 บิต พื้นที่ว่างประมาณ 1 GB และอินเทอร์เน็ตตอนติดตั้งครั้งแรก
 
-มีตัวติดตั้งให้เลือกสองแบบใน [Releases ล่าสุด](https://github.com/napejoon/html-slides-releases/releases/latest) ให้เลือกแบบเดียวเท่านั้น
+มีตัวติดตั้งให้เลือกสองแบบใน [Releases ล่าสุด](https://github.com/napejoon/hyperstage-releases/releases/latest) ให้เลือกแบบเดียวเท่านั้น
 
 | ไฟล์ | ติดตั้งให้ | ต้องเป็น admin | เหมาะกับ |
 |---|---|---|---|
-| `html-slides_<เวอร์ชัน>_x64-setup.exe` | ผู้ใช้คนเดียว (`%LOCALAPPDATA%\Programs\HTML Slides`) | ไม่ต้อง | ใช้เองบนเครื่องตัวเอง (แนะนำ) |
-| `html-slides_<เวอร์ชัน>_x64.msi` | ทุกคนในเครื่อง (`C:\Program Files\HTML Slides`) | ต้อง | ห้องแล็บหรือฝ่าย IT ที่ติดตั้งหลายเครื่อง |
+| `hyperstage_<เวอร์ชัน>_x64-setup.exe` | ผู้ใช้คนเดียว (`%LOCALAPPDATA%\Programs\Hyperstage`) | ไม่ต้อง | ใช้เองบนเครื่องตัวเอง (แนะนำ) |
+| `hyperstage_<เวอร์ชัน>_x64.msi` | ทุกคนในเครื่อง (`C:\Program Files\Hyperstage`) | ต้อง | ห้องแล็บหรือฝ่าย IT ที่ติดตั้งหลายเครื่อง |
 
 ขั้นตอน:
 
-1. ดาวน์โหลด `.exe` (หรือ `.msi`) จาก [Releases ล่าสุด](https://github.com/napejoon/html-slides-releases/releases/latest)
+1. ดาวน์โหลด `.exe` (หรือ `.msi`) จาก [Releases ล่าสุด](https://github.com/napejoon/hyperstage-releases/releases/latest)
 2. ดับเบิลคลิกไฟล์ที่ดาวน์โหลดมา
 3. **ถ้า Windows ขึ้นกล่องสีน้ำเงิน "Windows protected your PC"** (SmartScreen) แปลว่าตัวติดตั้งรุ่นนี้ยังไม่มีใบรับรองการลงนามโค้ด ให้กด **More info** แล้วกด **Run anyway**
    - ถ้าเปิด **Smart App Control** ไว้ Windows จะบล็อกตัวติดตั้งที่ไม่ได้ลงนามทันที และไม่มีปุ่ม Run anyway ต้องปิด Smart App Control ก่อนที่ Settings > Privacy & security > Windows Security > App & browser control > Smart App Control เมื่อปิดแล้วจะเปิดกลับไม่ได้ถ้าไม่ติดตั้ง Windows ใหม่ ถ้าไม่อยากปิด ให้รอรุ่นที่ลงนามแล้ว
@@ -53,13 +55,13 @@ HTML Slides สร้างสไลด์นำเสนอที่ **อธ�
 5. ตัวติดตั้งจะทำ **Setup** ต่อทันที คือดาวน์โหลดสองอย่างที่ห้ามแจกจ่ายไปพร้อมโปรแกรม (รวมประมาณ 230 MB ครั้งเดียวต่อผู้ใช้หนึ่งคน) และตรวจ SHA-256 ทุกไฟล์:
    - **Chrome headless shell 156.0.8078.4** จาก Playwright ใช้วาดภาพ จับภาพ และส่งออก
    - **ffmpeg 9.0.2** (essentials build ของ Gyan) ใช้สร้าง MP4
-6. กด Finish หน้าต่าง **HTML Slides** จะเปิดขึ้นมา ครั้งต่อไปเปิดได้จาก Start menu ชื่อ "HTML Slides"
+6. กด Finish หน้าต่าง **Hyperstage** จะเปิดขึ้นมา ครั้งต่อไปเปิดได้จาก Start menu ชื่อ "Hyperstage"
 
-ถ้าตอนติดตั้งไม่ได้ต่ออินเทอร์เน็ต การติดตั้งจะยังสำเร็จ แต่ Setup จะยังไม่ครบ เมื่อออนไลน์แล้วให้เปิดหน้าต่าง HTML Slides > **เกี่ยวกับและอัปเดต** > **Retry Setup** หลัง Setup ครบแล้วโปรแกรมใช้งานแบบออฟไลน์ได้ทั้งหมด
+ถ้าตอนติดตั้งไม่ได้ต่ออินเทอร์เน็ต การติดตั้งจะยังสำเร็จ แต่ Setup จะยังไม่ครบ เมื่อออนไลน์แล้วให้เปิดหน้าต่าง Hyperstage > **เกี่ยวกับและอัปเดต** > **Retry Setup** หลัง Setup ครบแล้วโปรแกรมใช้งานแบบออฟไลน์ได้ทั้งหมด
 
-> หน้าต่าง HTML Slides เปิดใน Microsoft Edge แบบหน้าต่างแอป และมีหน้าต่างคอนโซลย่ออยู่ที่ taskbar อีกหนึ่งหน้าต่าง คอนโซลนั้นคือตัวโปรแกรมที่ทำงานอยู่ ถ้าปิดคอนโซล หน้าต่างโปรแกรมจะใช้ต่อไม่ได้ เมื่อปิดหน้าต่าง HTML Slides ตัวโปรแกรมจะหยุดเองภายใน 30 วินาที
+> หน้าต่าง Hyperstage เปิดใน Microsoft Edge แบบหน้าต่างแอป และมีหน้าต่างคอนโซลย่ออยู่ที่ taskbar อีกหนึ่งหน้าต่าง คอนโซลนั้นคือตัวโปรแกรมที่ทำงานอยู่ ถ้าปิดคอนโซล หน้าต่างโปรแกรมจะใช้ต่อไม่ได้ เมื่อปิดหน้าต่าง Hyperstage ตัวโปรแกรมจะหยุดเองภายใน 30 วินาที
 
-ถอนการติดตั้ง: Settings > Apps > Installed apps > HTML Slides > Uninstall ถ้าจะลบไฟล์ที่ Setup ดาวน์โหลดมาด้วย ให้ลบโฟลเดอร์ `%LOCALAPPDATA%\html-slides` เด็คของคุณใน `Documents\html-slides` จะไม่ถูกลบ
+ถอนการติดตั้ง: Settings > Apps > Installed apps > Hyperstage > Uninstall ถ้าจะลบไฟล์ที่ Setup ดาวน์โหลดมาด้วย ให้ลบโฟลเดอร์ `%LOCALAPPDATA%\hyperstage` เด็คของคุณใน `Documents\hyperstage` จะไม่ถูกลบ
 
 ## 2. ติดตั้งบน Ubuntu
 
@@ -70,37 +72,37 @@ HTML Slides สร้างสไลด์นำเสนอที่ **อธ�
 **ขั้นที่ 1: ดาวน์โหลดกุญแจของ repository**
 
 ```bash
-sudo wget -qO /usr/share/keyrings/html-slides-archive-keyring.pgp \
-  https://raw.githubusercontent.com/napejoon/html-slides-releases/main/keys/html-slides-archive-keyring.pgp
+sudo wget -qO /usr/share/keyrings/hyperstage-archive-keyring.pgp \
+  https://raw.githubusercontent.com/napejoon/hyperstage-releases/main/keys/hyperstage-archive-keyring.pgp
 ```
 
 **ขั้นที่ 2: ตรวจลายนิ้วมือของกุญแจ** ต้องตรงกับค่าด้านล่างทุกตัวอักษร
 
 ```bash
-gpg --show-keys /usr/share/keyrings/html-slides-archive-keyring.pgp
+gpg --show-keys /usr/share/keyrings/hyperstage-archive-keyring.pgp
 ```
 
 ```
 37068170C47CADB135FEEDBFC0CC3DC388536F1D
 ```
 
-ถ้าไม่ตรง **อย่าทำต่อ** และลบไฟล์ทิ้งด้วย `sudo rm /usr/share/keyrings/html-slides-archive-keyring.pgp`
+ถ้าไม่ตรง **อย่าทำต่อ** และลบไฟล์ทิ้งด้วย `sudo rm /usr/share/keyrings/hyperstage-archive-keyring.pgp`
 
 **ขั้นที่ 3: เพิ่ม repository**
 
 ```bash
-sudo tee /etc/apt/sources.list.d/html-slides.sources >/dev/null <<'EOF'
+sudo tee /etc/apt/sources.list.d/hyperstage.sources >/dev/null <<'EOF'
 Types: deb
-URIs: https://github.com/napejoon/html-slides-releases/releases/latest/download/
+URIs: https://github.com/napejoon/hyperstage-releases/releases/latest/download/
 Suites: ./
-Signed-By: /usr/share/keyrings/html-slides-archive-keyring.pgp
+Signed-By: /usr/share/keyrings/hyperstage-archive-keyring.pgp
 EOF
 ```
 
 **ขั้นที่ 4: จำกัดสิทธิ์ของ repository** ไม่ให้แทนที่แพ็กเกจของ Ubuntu (แนะนำ)
 
 ```bash
-sudo tee /etc/apt/preferences.d/html-slides.pref >/dev/null <<'EOF'
+sudo tee /etc/apt/preferences.d/hyperstage.pref >/dev/null <<'EOF'
 Package: *
 Pin: origin github.com
 Pin-Priority: 100
@@ -111,27 +113,27 @@ EOF
 
 ```bash
 sudo apt update
-sudo apt install html-slides
+sudo apt install hyperstage
 ```
 
-apt จะติดตั้ง ffmpeg และ library ที่ Chromium ต้องใช้ให้ด้วย จากนั้น Setup จะดาวน์โหลด Chrome headless shell (ประมาณ 120 MB) ไปไว้ที่ `/var/opt/html-slides/ms-playwright` และตรวจ SHA-256 เมื่อเสร็จจะมี **HTML Slides** อยู่ในเมนูแอป (บน WSL2 จะไปอยู่ใน Start menu ของ Windows) หรือพิมพ์ `slides ui` ใน Terminal ก็ได้
+apt จะติดตั้ง ffmpeg และ library ที่ Chromium ต้องใช้ให้ด้วย จากนั้น Setup จะดาวน์โหลด Chrome headless shell (ประมาณ 120 MB) ไปไว้ที่ `/var/opt/hyperstage/ms-playwright` และตรวจ SHA-256 เมื่อเสร็จจะมี **Hyperstage** อยู่ในเมนูแอป (บน WSL2 จะไปอยู่ใน Start menu ของ Windows) หรือพิมพ์ `slides ui` ใน Terminal ก็ได้
 
 ถ้าตอนติดตั้งไม่ได้ต่ออินเทอร์เน็ต เมื่อออนไลน์แล้วให้รัน `sudo slides setup`
 
 ถอนการติดตั้ง:
 
 ```bash
-sudo apt purge html-slides
-sudo rm /etc/apt/sources.list.d/html-slides.sources /etc/apt/preferences.d/html-slides.pref
+sudo apt purge hyperstage
+sudo rm /etc/apt/sources.list.d/hyperstage.sources /etc/apt/preferences.d/hyperstage.pref
 ```
 
-เด็คของคุณใน `~/Documents/html-slides` จะไม่ถูกลบ
+เด็คของคุณใน `~/Documents/hyperstage` จะไม่ถูกลบ
 
 ## 3. เด็คแรกใน 10 นาที
 
 ![รายการเด็ค](images/ui-home.png)
 
-1. เปิด **HTML Slides** โปรแกรมจะสร้าง **Workspace** ไว้ที่ `Documents/html-slides/` ซึ่งมี `decks/` สำหรับต้นฉบับ และ `out/` สำหรับผลลัพธ์ พร้อมใส่เด็คตัวอย่าง `three-slides` ไว้ให้
+1. เปิด **Hyperstage** โปรแกรมจะสร้าง **Workspace** ไว้ที่ `Documents/hyperstage/` ซึ่งมี `decks/` สำหรับต้นฉบับ และ `out/` สำหรับผลลัพธ์ พร้อมใส่เด็คตัวอย่าง `three-slides` ไว้ให้
 2. คลิก `three-slides` แล้วกด **Build** จะเห็นภาพตัวอย่างของสไลด์แรก กด **นำเสนอ** แล้วทุกจอจะเต็มจอทันทีแบบ PowerPoint จอหลักเป็น Presenter View (สไลด์ปัจจุบัน คลิกถัดไป โน้ต และเวลา) จอที่สองฉายสไลด์ ถ้ามีจอเดียว Presenter View จะเต็มจอ (กด **เริ่มนำเสนอ** ถ้าต้องการหน้าต่างฉายสไลด์)
    - ขั้นถัดไป: **→**, **Space**, **Enter**, **Page Down** หรือคลิก
    - ย้อนกลับ: **←**, **Page Up** หรือ **Backspace**
@@ -278,7 +280,7 @@ count-up #q from=0 dur=1.2s
 - **PDF ทีละขั้น**: หนึ่งหน้าต่อขั้น ใช้ฉายด้วยโปรแกรมอ่าน PDF
 - **Sheet** (สร้างจาก command line): ภาพย่อของทุกขั้นรวมในภาพเดียว ใช้ตรวจงานอย่างรวดเร็ว
 
-ไฟล์ทั้งหมดอยู่ใน `Documents/html-slides/out/`
+ไฟล์ทั้งหมดอยู่ใน `Documents/hyperstage/out/`
 
 ## 8. ตรวจ QA
 
@@ -319,7 +321,7 @@ slides import presentation.html -o decks/talk
 
 คำสั่งเลือกตัวนำเข้าตามนามสกุล (`.pptx`, `.html`, `.htm`) ผลลัพธ์เป็น `deck.md`, `assets/` และ `import-report.md` และเด็คถูก build ให้ทันที เป้าหมายคือเด็คที่แก้ต่อได้ ไม่ใช่หน้าตาเดิมทุกพิกเซล สีและฟอนต์เดิมจะใช้ธีมของโปรแกรมแทน และรายงานบอกทีละสไลด์ว่าอะไรถูกตัดออก
 
-ไม่ต้องใช้เทอร์มินัลก็ได้: กดปุ่ม **นำเข้า** ในหน้าเด็คทั้งหมดของหน้าต่าง HTML Slides เลือก **แปลง PPTX / HTML เป็นเด็คที่แก้ได้** แล้วเลือกไฟล์ `.pptx`, `.html` หรือ `.htm` (ไม่เกิน 300 MB) ชื่อไฟล์จะเป็นชื่อเด็ค และ Claude ก็แปลงได้เองผ่านเครื่องมือ MCP `import` โดยใส่ `original: false`
+ไม่ต้องใช้เทอร์มินัลก็ได้: กดปุ่ม **นำเข้า** ในหน้าเด็คทั้งหมดของหน้าต่าง Hyperstage เลือก **แปลง PPTX / HTML เป็นเด็คที่แก้ได้** แล้วเลือกไฟล์ `.pptx`, `.html` หรือ `.htm` (ไม่เกิน 300 MB) ชื่อไฟล์จะเป็นชื่อเด็ค และ Claude ก็แปลงได้เองผ่านเครื่องมือ MCP `import` โดยใส่ `original: false`
 
 ภาพที่ไฟล์ HTML อ้างถึงเป็นไฟล์แยกข้างไฟล์ (เช่น `<img src="pic.png">`) จะอ่านไม่ได้เมื่อนำเข้าผ่านปุ่ม **นำเข้า** เพราะโปรแกรมได้รับเฉพาะไฟล์ HTML ไฟล์เดียว ให้ฝังภาพไว้ในไฟล์ (data URL) หรือใช้คำสั่ง `slides import` หรือเครื่องมือ MCP `import` ซึ่งอ่านภาพข้างไฟล์ได้ ภาพที่อ่านไม่ได้จะอยู่ในหัวข้อ Dropped ของรายงาน
 
@@ -355,11 +357,11 @@ slides import presentation.html -o decks/talk
 
 ## 11. คำสั่งทั้งหมด (command line)
 
-บน Ubuntu ใช้คำสั่ง `slides` ได้เลย บน Windows ให้ใช้ `"%LOCALAPPDATA%\Programs\HTML Slides\node\node.exe" "%LOCALAPPDATA%\Programs\HTML Slides\app\tools\slides.mjs"` แทนคำว่า `slides` ทุกคำสั่งให้รันในโฟลเดอร์ Workspace
+บน Ubuntu ใช้คำสั่ง `slides` ได้เลย บน Windows ให้ใช้ `"%LOCALAPPDATA%\Programs\Hyperstage\node\node.exe" "%LOCALAPPDATA%\Programs\Hyperstage\app\tools\slides.mjs"` แทนคำว่า `slides` ทุกคำสั่งให้รันในโฟลเดอร์ Workspace
 
 | คำสั่ง | ผลลัพธ์ |
 |---|---|
-| `slides ui` | เปิดหน้าต่าง HTML Slides |
+| `slides ui` | เปิดหน้าต่าง Hyperstage |
 | `slides build decks/<ชื่อ>` | `out/<ชื่อ>.html` |
 | `slides export decks/<ชื่อ> --mp4 [--fps 30]` | `out/<ชื่อ>.mp4` |
 | `slides export decks/<ชื่อ> --pdf [--per-step]` | `out/<ชื่อ>.pdf` (`--per-step`: `out/<ชื่อ>.steps.pdf`) |
@@ -379,17 +381,17 @@ slides import presentation.html -o decks/talk
 | Smart App Control บล็อก และไม่มีปุ่ม Run anyway | ตัวติดตั้งยังไม่ได้ลงนาม ต้องปิด Smart App Control หรือรอรุ่นที่ลงนามแล้ว |
 | หน้า เกี่ยวกับและอัปเดต แสดง Browser หรือ ffmpeg เป็น ✗ | ต่ออินเทอร์เน็ตแล้วกด **Retry Setup** (บน Ubuntu ใช้ `sudo slides setup`) |
 | Setup ล้มเหลวเพราะ proxy ของหน่วยงาน | ตั้งค่า `HTTPS_PROXY` แล้วรัน `slides setup` อีกครั้ง |
-| ปุ่มอัปเดตบน Ubuntu หรือ WSL บอกว่าใช้ pkexec ไม่ได้ | รัน `sudo apt update && sudo apt install --only-upgrade html-slides` |
+| ปุ่มอัปเดตบน Ubuntu หรือ WSL บอกว่าใช้ pkexec ไม่ได้ | รัน `sudo apt update && sudo apt install --only-upgrade hyperstage` |
 | เปิดโปรแกรมแล้วไม่เห็นหน้าต่าง | โปรแกรมอาจเปิดหน้าต่างไว้แล้ว ให้ดูที่ taskbar ถ้าเครื่องไม่มี Edge หรือ Chrome โปรแกรมจะเปิดในเบราว์เซอร์หลักแทน |
 | Export MP4 ไม่ได้ | รัน `slides doctor` แล้วดูบรรทัด ffmpeg ต้องเป็น OK และมี libx264 |
 | QA ข้อ 4 หรือ 5 ไม่ผ่าน | ตัดข้อความบนสไลด์ให้สั้นลง ย้ายรายละเอียดไปไว้ในโน้ต หรือแบ่งเป็นสองสไลด์ |
-| ต้องการย้าย Workspace | แก้ค่า `"workspace"` ใน `%APPDATA%\html-slides\settings.json` (บน Ubuntu คือ `~/.config/html-slides/settings.json`) |
+| ต้องการย้าย Workspace | แก้ค่า `"workspace"` ใน `%APPDATA%\hyperstage\settings.json` (บน Ubuntu คือ `~/.config/hyperstage/settings.json`) |
 
-ถ้ายังแก้ไม่ได้ ให้แจ้งที่ [Issues](https://github.com/napejoon/html-slides-releases/issues) พร้อมแนบผลของ `slides doctor` และ `slides setup --status`
+ถ้ายังแก้ไม่ได้ ให้แจ้งที่ [Issues](https://github.com/napejoon/hyperstage-releases/issues) พร้อมแนบผลของ `slides doctor` และ `slides setup --status`
 
 ## 13. สัญญาอนุญาตของส่วนประกอบ
 
-- **HTML Slides** เป็นฟรีแวร์ ใช้ได้ฟรีทุกจุดประสงค์รวมถึงงานเชิงพาณิชย์ แชร์ตัวติดตั้งต้นฉบับได้ แต่ห้ามแจกจ่ายตัวที่ดัดแปลงแล้ว ([LICENSE](LICENSE))
+- **Hyperstage** เป็นฟรีแวร์ ใช้ได้ฟรีทุกจุดประสงค์รวมถึงงานเชิงพาณิชย์ แชร์ตัวติดตั้งต้นฉบับได้ แต่ห้ามแจกจ่ายตัวที่ดัดแปลงแล้ว ([LICENSE](LICENSE))
 - **เด็คที่คุณสร้างเป็นของคุณ** engine และ theme ที่ฝังในไฟล์ HTML ของทุกเด็คใช้สัญญาอนุญาต MIT จึงแชร์และแก้ไขได้อย่างอิสระ
 - **ส่วนประกอบที่มากับโปรแกรม**: Node.js (MIT), Playwright (Apache-2.0), esbuild (MIT), markdown-it และปลั๊กอิน (MIT), fast-xml-parser (MIT), pixelmatch (ISC), pngjs (MIT) และฟอนต์ IBM Plex Sans Thai กับ IBM Plex Mono (SIL Open Font License 1.1) รายละเอียดเต็มอยู่ใน `THIRD-PARTY-NOTICES.txt` ในโฟลเดอร์ที่ติดตั้ง
 - **ส่วนที่ไม่ได้แจกจ่ายไปกับโปรแกรม** แต่ Setup ดาวน์โหลดจากผู้เผยแพร่โดยตรงบนเครื่องของคุณ:
